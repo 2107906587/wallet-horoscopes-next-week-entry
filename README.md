@@ -2,7 +2,7 @@
 
 参赛作品：make.fun 悬赏「Wallet Horoscopes for Next Week」。
 
-悬赏页面：https://make.fun/bounty/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969
+悬赏页面：[Wallet Horoscopes for Next Week](https://make.fun/bounty/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969)
 
 ## 参赛行
 
